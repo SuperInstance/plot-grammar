@@ -1,0 +1,13 @@
+[package]
+name = "plot-grammar"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+license = "MIT"
+description = "Layered grammar-of-graphics plot specs with named validation, Vega-Lite export and deterministic SVG, zero dependencies"
+repository = "https://github.com/SuperInstance/plot-grammar"
+homepage = "https://github.com/SuperInstance/plot-grammar"
+keywords = ["plotting", "grammar-of-graphics", "vega-lite", "svg", "visualization"]
+categories = ["visualization", "science"]
+
+[dependencies]
