@@ -7,7 +7,7 @@ plotting crates mostly fuse spec and renderer. This core keeps the spec
 as data, validates it with named refusals, treats uncertainty as a
 first-class mark, and renders byte-deterministic SVG you can checksum.
 
-Not yet on crates.io at first push; enqueued with the publish sequencer.
+Published on crates.io as `plot-grammar` 0.1.0 — API docs at <https://docs.rs/plot-grammar>.
 
 ## Thesis
 
